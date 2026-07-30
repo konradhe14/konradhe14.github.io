@@ -8,7 +8,7 @@ export default function Footer() {
       className="snap-section flex min-h-screen flex-col justify-center border-t border-black/10 dark:border-white/10"
     >
       <Reveal>
-        <div className="mx-auto max-w-4xl px-6 py-12 text-center">
+        <div className="mx-auto max-w-4xl rounded-2xl bg-white/70 px-6 py-12 text-center backdrop-blur-sm dark:bg-black/50">
           <h2 className="text-2xl font-semibold tracking-tight">Get in touch</h2>
           <div className="mt-4 flex justify-center gap-4 text-sm">
             <a href={profile.links.github} target="_blank" rel="noreferrer" className="underline underline-offset-2">

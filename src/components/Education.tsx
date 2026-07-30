@@ -5,7 +5,7 @@ export default function Education() {
   return (
     <section id="education" className="snap-section flex min-h-screen flex-col justify-center px-6 py-16">
       <Reveal>
-        <div className="mx-auto w-full max-w-4xl">
+        <div className="mx-auto w-full max-w-4xl rounded-2xl bg-white/70 p-6 backdrop-blur-sm dark:bg-black/50 sm:p-10">
           <h2 className="text-2xl font-semibold tracking-tight">Education</h2>
           <div className="mt-8 space-y-6">
             {education.map((edu) => (

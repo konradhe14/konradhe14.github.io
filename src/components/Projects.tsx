@@ -7,7 +7,7 @@ export default function Projects() {
   return (
     <section id="projects" className="snap-section flex min-h-screen flex-col justify-center px-6 py-16">
       <Reveal>
-        <div className="mx-auto w-full max-w-4xl">
+        <div className="mx-auto w-full max-w-4xl rounded-2xl bg-white/70 p-6 backdrop-blur-sm dark:bg-black/50 sm:p-10">
           <h2 className="text-2xl font-semibold tracking-tight">Projects</h2>
           <div className="mt-8 grid gap-6 sm:grid-cols-2">
             {projects.map((p) => (
