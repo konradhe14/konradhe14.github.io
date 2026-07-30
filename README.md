@@ -1,36 +1,37 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# konradhe14.github.io
 
-## Getting Started
+Personal profile/portfolio page — a LinkedIn-style page with work experience, education,
+skills, and projects. Built with Next.js (static export) and a Three.js hero animation,
+deployed automatically to GitHub Pages on every push to `main`.
 
-First, run the development server:
+Live at: https://konradhe14.github.io
+
+## Editing your content
+
+All of the page's content lives in one file: [`src/data/profile.ts`](./src/data/profile.ts).
+Update the placeholder values there (marked with `TODO`) — name, headline, about text,
+experience, education, skills, projects, certifications, and languages — and the whole
+site updates automatically. No other files need to change for a content update.
+
+## Development
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 to view it locally.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+```
 
-## Learn More
+Static output is generated in `./out` (configured via `output: "export"` in `next.config.ts`).
 
-To learn more about Next.js, take a look at the following resources:
+## Deployment
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Pushing to `main` triggers `.github/workflows/deploy.yml`, which builds the static site and
+publishes it to GitHub Pages. In the repo settings, under **Pages**, the source must be set to
+**GitHub Actions** (one-time setup).
