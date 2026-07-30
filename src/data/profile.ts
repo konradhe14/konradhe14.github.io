@@ -7,7 +7,6 @@ export const profile = {
   name: "Konrad Hermanowski",
   headline: "Software Engineer", // TODO: e.g. "Full-Stack Developer | TypeScript & Cloud"
   location: "Germany", // TODO: your city/country
-  email: "konrad.hermanowski.007@gmail.com",
   links: {
     github: "https://github.com/konradhe14",
     linkedin: "https://de.linkedin.com/in/konradhe",
