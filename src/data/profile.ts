@@ -19,33 +19,6 @@ export type Profile = {
   aboutMe: string;
 };
 
-export const profile: Record<Locale, Profile> = {
-  "en": {
-    "name": "Konrad Hermanowski",
-    "headline": "Full-Stack Engineer | Frontend Architect",
-    "location": "Bad Soden am Taunus, Germany",
-    "links": {
-      "github": "https://github.com/konradhe14",
-      "linkedin": "https://www.linkedin.com/in/konradhe",
-      "website": "https://konradhe14.github.io"
-    },
-    "about": "Full-stack software engineer focused on core-banking and financial-services systems — from Java/Kotlin Spring Boot services to Angular frontends. Experienced in modernizing legacy systems, from frontend migrations to Angular to new microservices built with Domain-Driven Design, and in delivering workflow-driven applications on Camunda/Operaton. The path there began in 2020 with a dual-study programme at COM Software GmbH (now S&N Invent AG). The B.Sc. in Business Informatics followed alongside work, successfully completed in December 2025.\n",
-    "aboutMe": "Away from my professional career I am a curious and active person with a\nwide range of interests. Basketball has been part of my life since my\nteens and remains important to me today. Thanks to many years in the same\nclub I still play actively; I was also a youth coach for a time. Since\n2017 I have additionally officiated as a referee for the Hessian\nBasketball Association. Sport has shown me how much team spirit,\nreliability and mutual support matter.\n\nThat commitment to people has run through other areas of my life as well:\nI also volunteered as a supervisor at the school-holiday programme in Bad\nSoden am Taunus. After my Abitur I worked the checkout at REWE so that I\ncould pay for a desktop PC of my own with money I had earned myself.\nLooking back, that was a valuable experience, because it taught me to set\npersonal goals and pursue them independently.\n\nIn my free time I like to be out and about: I travel a lot, read widely\nand cycle regularly. Motorcycling is a particular passion of mine, even\nthough I do not currently own a bike.\n\nOn the technical side I enjoy homelabbing: an N100 server runs Proxmox,\nOPNsense, Home Assistant and other services, while local AI models run\nthrough Ollama on a Mac mini M4.\n"
-  },
-  "de": {
-    "name": "Konrad Hermanowski",
-    "headline": "Full-Stack Engineer | Frontend-Architekt",
-    "location": "Bad Soden am Taunus, Deutschland",
-    "links": {
-      "github": "https://github.com/konradhe14",
-      "linkedin": "https://www.linkedin.com/in/konradhe",
-      "website": "https://konradhe14.github.io"
-    },
-    "about": "Full-Stack Software Engineer mit Fokus auf Kernbankensysteme und Finance-Anwendungen — von Java/Kotlin Spring-Boot-Services bis zu Angular-Frontends. Erfahrung in der Modernisierung von Altsystemen, von Frontend-Migrationen auf Angular bis zu neuen Microservices nach Domain-Driven Design, sowie in der Umsetzung workflow-getriebener Anwendungen auf Camunda/Operaton. Der Einstieg erfolgte 2020 über ein duales Studium bei der COM Software GmbH (heute S&N Invent AG). Der B.Sc. Wirtschaftsinformatik folgte berufsbegleitend mit dem erfolgreichen Abschluss im Dezember 2025.\n",
-    "aboutMe": "Auch abseits meines beruflichen Werdegangs bin ich ein vielseitig\ninteressierter und aktiver Mensch. Basketball begleitet mich bereits seit\nmeiner Jugend und ist bis heute ein wichtiger Bestandteil meines Lebens.\nDurch meine langjährige Vereinszugehörigkeit spiele ich weiterhin selbst\naktiv; zudem war ich als Jugendtrainer tätig. Seit 2017 bin ich als\nSchiedsrichter im Hessischen Basketball Verband im Einsatz. Der Sport hat\nmir gezeigt, wie wichtig Teamgeist, Verlässlichkeit und gegenseitige\nUnterstützung sind.\n\nEngagement und der Kontakt zu Menschen haben mich auch in anderen\nBereichen begleitet: So war ich als Betreuer bei den Ferienspielen der\nStadt Bad Soden am Taunus tätig. Nach meinem Abitur habe ich außerdem bei\nREWE an der Kasse gearbeitet, um mir durch eigenes Geld einen Desktop-PC\nzu finanzieren. Rückblickend war das eine wertvolle Erfahrung, weil ich\ndadurch gelernt habe, mir persönliche Ziele zu setzen und diese\neigenständig zu verfolgen.\n\nIn meiner Freizeit bin ich gerne unterwegs und aktiv: Ich reise viel, lese\ngerne und fahre regelmäßig Fahrrad. Eine besondere Leidenschaft ist\naußerdem das Motorradfahren, auch wenn ich aktuell kein eigenes Motorrad\nbesitze.\n\nTechnisch reizt mich das Homelabbing: Auf einem N100-Server betreibe ich\nProxmox, OPNsense, Home Assistant und weitere Dienste, während lokale\nKI-Modelle über Ollama auf einem Mac mini M4 laufen.\n"
-  }
-};
-
 export type ExperienceEntry = {
   company: string;
   role: string;
@@ -71,11 +44,38 @@ export type ProjectEntry = {
   repo?: string;
 };
 
-export const experience: Record<Locale, ExperienceEntry[]> = {
+export const profileByLocale: Record<Locale, Profile> = {
+  "en": {
+    "name": "Konrad Hermanowski",
+    "headline": "Full-Stack Engineer | Frontend Architect",
+    "location": "Bad Soden am Taunus, Germany",
+    "links": {
+      "github": "https://github.com/konradhe14",
+      "linkedin": "https://www.linkedin.com/in/konradhe",
+      "website": "https://konradhe14.github.io"
+    },
+    "about": "Full-stack software engineer focused on core-banking and financial-services systems — from Java/Kotlin Spring Boot services to Angular frontends. Experienced in modernizing legacy systems, from frontend migrations to Angular to new microservices built with Domain-Driven Design, and in delivering workflow-driven applications on Camunda/Operaton. The path there began in 2020 with a dual-study programme at COM Software GmbH (now S&N Invent AG). The B.Sc. in Business Informatics followed alongside work, successfully completed in December 2025.\n",
+    "aboutMe": "Away from my professional career I am a curious and active person with a\nwide range of interests. Basketball has been part of my life since my\nteens and remains important to me today. Thanks to many years in the same\nclub I still play actively; I was also a youth coach for a time. Since\n2017 I have additionally officiated as a referee for the Hessian\nBasketball Association. Sport has shown me how much team spirit,\nreliability and mutual support matter.\n\nThat commitment to people has run through other areas of my life as well:\nI also volunteered as a supervisor at the school-holiday programme in Bad\nSoden am Taunus. After my Abitur I worked the checkout at REWE so that I\ncould pay for a desktop PC of my own with money I had earned myself.\nLooking back, that was a valuable experience, because it taught me to set\npersonal goals and pursue them independently.\n\nIn my free time I like to be out and about: I travel a lot, read widely\nand cycle regularly. Motorcycling is a particular passion of mine, even\nthough I do not currently own a bike.\n\nOn the technical side I enjoy homelabbing: an N100 server runs Proxmox,\nOPNsense, Home Assistant and other services, while local AI models run\nthrough Ollama on a Mac mini M4.\n"
+  },
+  "de": {
+    "name": "Konrad Hermanowski",
+    "headline": "Full-Stack Engineer | Frontend-Architekt",
+    "location": "Bad Soden am Taunus, Deutschland",
+    "links": {
+      "github": "https://github.com/konradhe14",
+      "linkedin": "https://www.linkedin.com/in/konradhe",
+      "website": "https://konradhe14.github.io"
+    },
+    "about": "Full-Stack Software Engineer mit Fokus auf Kernbankensysteme und Finance-Anwendungen — von Java/Kotlin Spring-Boot-Services bis zu Angular-Frontends. Erfahrung in der Modernisierung von Altsystemen, von Frontend-Migrationen auf Angular bis zu neuen Microservices nach Domain-Driven Design, sowie in der Umsetzung workflow-getriebener Anwendungen auf Camunda/Operaton. Der Einstieg erfolgte 2020 über ein duales Studium bei der COM Software GmbH (heute S&N Invent AG). Der B.Sc. Wirtschaftsinformatik folgte berufsbegleitend mit dem erfolgreichen Abschluss im Dezember 2025.\n",
+    "aboutMe": "Auch abseits meines beruflichen Werdegangs bin ich ein vielseitig\ninteressierter und aktiver Mensch. Basketball begleitet mich bereits seit\nmeiner Jugend und ist bis heute ein wichtiger Bestandteil meines Lebens.\nDurch meine langjährige Vereinszugehörigkeit spiele ich weiterhin selbst\naktiv; zudem war ich als Jugendtrainer tätig. Seit 2017 bin ich als\nSchiedsrichter im Hessischen Basketball Verband im Einsatz. Der Sport hat\nmir gezeigt, wie wichtig Teamgeist, Verlässlichkeit und gegenseitige\nUnterstützung sind.\n\nEngagement und der Kontakt zu Menschen haben mich auch in anderen\nBereichen begleitet: So war ich als Betreuer bei den Ferienspielen der\nStadt Bad Soden am Taunus tätig. Nach meinem Abitur habe ich außerdem bei\nREWE an der Kasse gearbeitet, um mir durch eigenes Geld einen Desktop-PC\nzu finanzieren. Rückblickend war das eine wertvolle Erfahrung, weil ich\ndadurch gelernt habe, mir persönliche Ziele zu setzen und diese\neigenständig zu verfolgen.\n\nIn meiner Freizeit bin ich gerne unterwegs und aktiv: Ich reise viel, lese\ngerne und fahre regelmäßig Fahrrad. Eine besondere Leidenschaft ist\naußerdem das Motorradfahren, auch wenn ich aktuell kein eigenes Motorrad\nbesitze.\n\nTechnisch reizt mich das Homelabbing: Auf einem N100-Server betreibe ich\nProxmox, OPNsense, Home Assistant und weitere Dienste, während lokale\nKI-Modelle über Ollama auf einem Mac mini M4 laufen.\n"
+  }
+};
+export const profile: Profile = profileByLocale.en;
+
+export const experienceByLocale: Record<Locale, ExperienceEntry[]> = {
   "en": [
     {
       "company": "S&N Invent AG",
-      "employer": "S&N Invent AG (formerly COM Software GmbH)",
       "role": "Software Engineer",
       "location": "Eschborn, Germany (Hybrid)",
       "startDate": "12/2025",
@@ -88,7 +88,6 @@ export const experience: Record<Locale, ExperienceEntry[]> = {
     },
     {
       "company": "S&N Invent AG",
-      "employer": "S&N Invent AG (formerly COM Software GmbH)",
       "role": "Software Engineer",
       "location": "Eschborn, Germany (Hybrid)",
       "startDate": "02/2025",
@@ -99,7 +98,6 @@ export const experience: Record<Locale, ExperienceEntry[]> = {
     },
     {
       "company": "S&N Invent AG (formerly COM Software GmbH)",
-      "employer": "S&N Invent AG (formerly COM Software GmbH)",
       "role": "Software Engineer",
       "location": "Eschborn, Germany (Hybrid)",
       "startDate": "03/2022",
@@ -111,7 +109,6 @@ export const experience: Record<Locale, ExperienceEntry[]> = {
     },
     {
       "company": "COM Software GmbH",
-      "employer": "S&N Invent AG (formerly COM Software GmbH)",
       "role": "Junior Software Engineer",
       "location": "Eschborn, Germany (Hybrid)",
       "startDate": "09/2020",
@@ -124,7 +121,6 @@ export const experience: Record<Locale, ExperienceEntry[]> = {
   "de": [
     {
       "company": "S&N Invent AG",
-      "employer": "S&N Invent AG (vormals COM Software GmbH)",
       "role": "Software Engineer",
       "location": "Eschborn, Deutschland (Hybrid)",
       "startDate": "12/2025",
@@ -137,7 +133,6 @@ export const experience: Record<Locale, ExperienceEntry[]> = {
     },
     {
       "company": "S&N Invent AG",
-      "employer": "S&N Invent AG (vormals COM Software GmbH)",
       "role": "Software Engineer",
       "location": "Eschborn, Deutschland (Hybrid)",
       "startDate": "02/2025",
@@ -148,7 +143,6 @@ export const experience: Record<Locale, ExperienceEntry[]> = {
     },
     {
       "company": "S&N Invent AG (vormals COM Software GmbH)",
-      "employer": "S&N Invent AG (vormals COM Software GmbH)",
       "role": "Software Engineer",
       "location": "Eschborn, Deutschland (Hybrid)",
       "startDate": "03/2022",
@@ -160,7 +154,6 @@ export const experience: Record<Locale, ExperienceEntry[]> = {
     },
     {
       "company": "COM Software GmbH",
-      "employer": "S&N Invent AG (vormals COM Software GmbH)",
       "role": "Junior Software Engineer",
       "location": "Eschborn, Deutschland (Hybrid)",
       "startDate": "09/2020",
@@ -171,17 +164,16 @@ export const experience: Record<Locale, ExperienceEntry[]> = {
     }
   ]
 };
+export const experience: ExperienceEntry[] = experienceByLocale.en;
 
-export const education: Record<Locale, EducationEntry[]> = {
+export const educationByLocale: Record<Locale, EducationEntry[]> = {
   "en": [
     {
       "institution": "IU Internationale Hochschule",
       "degree": "B.Sc., Business Informatics (Wirtschaftsinformatik)",
       "startDate": "08/2024",
       "endDate": "12/2025",
-      "details": "distance learning",
-      "thesis": "“Comparison of State-Management Approaches in Angular Applications: Effects on Performance, Maintainability and Developer Productivity”",
-      "grade": "1.3"
+      "details": "distance learning"
     },
     {
       "institution": "Provadis Hochschule",
@@ -203,9 +195,7 @@ export const education: Record<Locale, EducationEntry[]> = {
       "degree": "B.Sc. Wirtschaftsinformatik",
       "startDate": "08/2024",
       "endDate": "12/2025",
-      "details": "Fernstudium",
-      "thesis": "„Vergleich von State-Management-Ansätzen in Angular-Anwendungen: Auswirkungen auf Performance, Wartbarkeit und Entwicklerproduktivität“",
-      "grade": "1,3"
+      "details": "Fernstudium"
     },
     {
       "institution": "Provadis Hochschule",
@@ -222,8 +212,9 @@ export const education: Record<Locale, EducationEntry[]> = {
     }
   ]
 };
+export const education: EducationEntry[] = educationByLocale.en;
 
-export const skills: Record<Locale, Record<string, string[]>> = {
+export const skillsByLocale: Record<Locale, Record<string, string[]>> = {
   "en": {
     "Programming Languages": [
       "Java",
@@ -431,8 +422,9 @@ export const skills: Record<Locale, Record<string, string[]>> = {
     ]
   }
 };
+export const skills: Record<string, string[]> = skillsByLocale.en;
 
-export const projects: Record<Locale, ProjectEntry[]> = {
+export const projectsByLocale: Record<Locale, ProjectEntry[]> = {
   "en": [
     {
       "name": "Core Banking Transformation & Process Automation",
@@ -666,8 +658,9 @@ export const projects: Record<Locale, ProjectEntry[]> = {
     }
   ]
 };
+export const projects: ProjectEntry[] = projectsByLocale.en;
 
-export const certifications: Record<Locale, string[]> = {
+export const certificationsByLocale: Record<Locale, string[]> = {
   "en": [
     "Certified STACKIT Cloud Engineer (2026)",
     "Banking Expertise for IT Professionals — Frankfurt School of Finance & Management (2026)",
@@ -679,8 +672,9 @@ export const certifications: Record<Locale, string[]> = {
     "EXIN Agile Scrum Master (2022)"
   ]
 };
+export const certifications: string[] = certificationsByLocale.en;
 
-export const languages: Record<Locale, { name: string; level: string }[]> = {
+export const languagesByLocale: Record<Locale, { name: string; level: string }[]> = {
   "en": [
     {
       "name": "German",
@@ -710,3 +704,4 @@ export const languages: Record<Locale, { name: string; level: string }[]> = {
     }
   ]
 };
+export const languages: { name: string; level: string }[] = languagesByLocale.en;
